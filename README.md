@@ -1,13 +1,13 @@
 # EZ Scanner
 
-![EZ Scanner screenshot](screenshot.jpg)
-
 Recursive malicious code scanner for source/text files that you have downloaded from sketchy internet sites. 
 
 This is a heuristic scanner, not a guarantee of compromise detection.
 But should detect most of the common "sketchy code" shit patterns that are often found in malicious payloads, webshells, and obfuscated scripts. It's designed to be fast and easy to use for quick triage of downloaded code.
 
 It helps with quick triage by scoring findings and labeling risk per file (`LOW` -> `CRITICAL`).
+
+![EZ Scanner screenshot](screenshot.jpg)
 
 ## What It Does
 
