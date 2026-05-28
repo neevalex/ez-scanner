@@ -1,5 +1,7 @@
 # EZ Scanner
 
+![EZ Scanner screenshot](screenshot.jpg)
+
 Recursive malicious code scanner for source/text files that you have downloaded from sketchy internet sites. 
 
 This is a heuristic scanner, not a guarantee of compromise detection.
