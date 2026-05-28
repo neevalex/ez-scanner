@@ -120,4 +120,4 @@ ezscanner /tmp/suspicious-drop --output scan-report.txt
 
 ## License
 
-Add your preferred license (for example MIT) in a `LICENSE` file.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
